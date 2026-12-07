@@ -5,6 +5,33 @@ All notable changes to this project will be documented in this file.
 This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and follows [Semantic Versioning](https://semver.org/).
 
+## [0.1.3] - 2026-12-07
+
+### Build system 🛠️
+
+- Raise the minor version for a breaking change before 1.0 (#29)
+
+### CI/CD ⚙️
+
+- Move shared workflows to v2.1 (#24)
+- Open the release PR as the organisation's ci app (#27)
+- Move to the shared workflows v3.2 (#31)
+
+### Fixed 🐛
+
+- Update rust crate zbus to 6.6.0 (#33)
+- Update rust crate windows-sys to 0.101.0 (#34)
+- Update non-major (#35)
+
+### Miscellaneous 🧹
+
+- Update rust crate librelay to v0.1.2 (#23)
+- Update rust crate zbus to 6.3.0 (#25)
+- Update svaroglab/.github action to v3 (#28)
+- Update non-major (#26)
+- Update non-major (#30)
+- Update non-major (#32)
+
 ## [0.1.2] - 2026-11-11
 
 ### Build system 🛠️
