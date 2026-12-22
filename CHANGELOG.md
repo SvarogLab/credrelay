@@ -5,6 +5,23 @@ All notable changes to this project will be documented in this file.
 This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and follows [Semantic Versioning](https://semver.org/).
 
+## [0.1.4] - 2026-12-22
+
+### Build system 🛠️
+
+- Update pin-project-lite to 0.2.19 (#41)
+
+### CI/CD ⚙️
+
+- Build, tag and release through the shared workflows v4.1.0 (#42)
+
+### Fixed 🐛
+
+- Update non-major (#37)
+- Update rust crate zbus to 6.7.0 (#38)
+- Update non-major (#39)
+- Update rust crate tokio to 1.55.0 (#40)
+
 ## [0.1.3] - 2026-12-07
 
 ### Build system 🛠️
