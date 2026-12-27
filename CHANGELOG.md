@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and follows [Semantic Versioning](https://semver.org/).
 
+## [0.1.5] - 2026-12-27
+
+### Build system 🛠️
+
+- Update non-major (#45)
+- Update rust crate zbus to 6.9.0 (#46)
+
 ## [0.1.4] - 2026-12-22
 
 ### Build system 🛠️
